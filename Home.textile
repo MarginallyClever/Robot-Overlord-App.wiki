@@ -62,6 +62,10 @@ h4. Exporting a jar file
 h5. Further reading for exporting a jar in Maven
 * "http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/":http://www.mkyong.com/maven/how-to-create-a-jar-file-with-maven/
 
+h3. API documentation
+
+"The API documentation is available on github.io":http://marginallyclever.github.io/Robot-Overlord-App/
+
 h3. Contributing
 
 When you are ready to share you changes, send us a "pull request.":https://help.github.com/articles/creating-a-pull-request/  
