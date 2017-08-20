@@ -41,6 +41,8 @@ h4. Setup Steps
     Also Note: ~/Evil-Overlord directory can be a path of your choice.
 # Read the "IDE Specific Steps":https://github.com/i-make-robots/Evil-Overlord/wiki#ide-specific-steps to learn how to configure your IDE for Evil Overlord development.
 
+# "Install kabeja":http://kabeja.sourceforge.net/docs/user/install.html
+
 h4. IDE Specific Steps
 
 h5. Eclipse 
