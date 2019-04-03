@@ -1,8 +1,8 @@
-h1. Road Map
+# Road Map
 
 _Last updated 2019-04-03_
 
-h2. Where we are (high level)
+## Where we are (high level)
 
 We have a generic robot arm designed with D-H parameters.
 We have a Sixi2 robot build from the generic robot.
@@ -10,7 +10,7 @@ We have full solving of forward kinematics (FK).
 We have partial solving of inverse kinematics (IK).
 We can load and display static models in the world.
 
-h2. Where we are going (high level)
+## Where we are going (high level)
 
 We need complete IK solving.  That means unravelling the spherical wrist of the robot arm.
 
@@ -29,7 +29,7 @@ When we have tooling THEN might add tool animation (gripper open/close?)
 
 When we can switch tools AND pick up and move parts AND record the process THEN we can gamify programming tasks for the arm and build scripts to begin manufacturing.
 
-h2. Where we are (code level)
+## Where we are (code level)
 
 `com.marginallyclever.robotOverlord.dhRobot` is the package where everything is happening right now.
 
