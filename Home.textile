@@ -1,4 +1,0 @@
-h1. Welcome
-
-"Getting Started":Getting Started
-"Road Map":Road Map
