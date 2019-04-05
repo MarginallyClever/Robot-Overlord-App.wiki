@@ -4,15 +4,20 @@ _Last updated 2019-04-03_
 
 ## Where we are (high level)
 
-We have a generic robot arm designed with D-H parameters.
-We have a Sixi2 robot build from the generic robot.
-We have full solving of forward kinematics (FK).
-We have partial solving of inverse kinematics (IK).
+**We have a generic robot arm designed with D-H parameters.**
+
+**We have a Sixi2 robot build from the generic robot.**
+
+**We have full solving of forward kinematics (FK).**
+
+**We have partial solving of inverse kinematics (IK).**
+2019-04-04: we have solving of the spherical wrist, but nothing to compensate for flipping around the singularity.
+
 We can load and display static models in the world.
 
 ## Where we are going (high level)
 
-We need complete IK solving.  That means unravelling the spherical wrist of the robot arm.
+We need complete IK solving.  That means unraveling the spherical wrist of the robot arm.  **Solved**
 
 Concurrently we need joystick support for joystick control.  `JInput` is what we hope to use.  We need Maven POM setup help.
 
