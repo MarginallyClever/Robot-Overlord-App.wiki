@@ -23,18 +23,13 @@ Concurrently we can read sensor input from the real robot and use that to adjust
 
 Concurrently we can find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
 
-When we have Jacobians THEN we can move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31)
-THEN we can use the controls to move XYZ and rotate the wrist UVW.
-THEN we can record, save, load, edit, and playback those paths (path control).  [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4)
-When we have path control AND joystick support THEN we can have drive-to-teach.  [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32)
-When we have path control AND sensor feedback THEN we can have push-to-teach.  [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33)
+When we have Jacobians THEN we can move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) THEN we can use the controls to move XYZ and rotate the wrist UVW. THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
 
 Concurrently we can add a tool on the end of the arm and build a system to switch tools (tooling).  [#34](https://github.com/MarginallyClever/Robot-Overlord-App/issues/34)
 
-When we have tooling THEN we can add pick up/drop off models with the tool (Part handling) [#35](https://github.com/MarginallyClever/Robot-Overlord-App/issues/35)
-When we have tooling THEN might add gripper open/close? (tool animation) [#36](https://github.com/MarginallyClever/Robot-Overlord-App/issues/36)
+When we have tooling THEN we can add pick up/drop off models with the tool (Part handling) [#35](https://github.com/MarginallyClever/Robot-Overlord-App/issues/35). When we have tooling THEN might add gripper open/close? (tool animation) [#36](https://github.com/MarginallyClever/Robot-Overlord-App/issues/36).
 
-When we can switch tools AND pick up and move parts AND record the process THEN we can gamify programming tasks for the arm and build scripts to begin manufacturing. (Gamification 1) [#37](https://github.com/MarginallyClever/Robot-Overlord-App/issues/37)
+When we can switch tools AND pick up and move parts AND record the process THEN we can gamify programming tasks for the arm and build scripts to begin manufacturing (Gamification 1) [#37](https://github.com/MarginallyClever/Robot-Overlord-App/issues/37).
 
 ## Where we are (code level)
 
