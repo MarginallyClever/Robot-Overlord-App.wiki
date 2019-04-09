@@ -1,6 +1,4 @@
-# Road Map
-
-_Last updated 2019-04-03_
+_Last updated 2019-04-08_
 
 ## Where we are (high level)
 
@@ -15,13 +13,13 @@ _Last updated 2019-04-03_
 
 We can load and display static models in the world.
 
+We have need joystick support [#27](https://github.com/MarginallyClever/Robot-Overlord-App/issues/27) for joystick control [#28](https://github.com/MarginallyClever/Robot-Overlord-App/issues/28).
+
 ## Where we are going (high level)
 
-Concurrently we need joystick support [#27](https://github.com/MarginallyClever/Robot-Overlord-App/issues/27) for joystick control [#28](https://github.com/MarginallyClever/Robot-Overlord-App/issues/28).
+We will read sensor input from the real robot and use that to adjust the FK of the robot (sensor feedback ).  [#29](https://github.com/MarginallyClever/Robot-Overlord-App/issues/29)
 
-Concurrently we can read sensor input from the real robot and use that to adjust the FK of the robot (sensor feedback ).  [#29](https://github.com/MarginallyClever/Robot-Overlord-App/issues/29)
-
-Concurrently we can find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
+Concurrently we will find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
 
 When we have Jacobians THEN we can move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) THEN we can use the controls to move XYZ and rotate the wrist UVW. THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
 
