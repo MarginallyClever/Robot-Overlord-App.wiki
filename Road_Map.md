@@ -21,7 +21,7 @@ We will read sensor input from the real robot and use that to adjust the FK of t
 
 Concurrently we will find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
 
-When we have Jacobians THEN we can move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) THEN we can use the controls to move XYZ and rotate the wrist UVW. THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
+When we have Jacobians THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) THEN we can use the controls to move XYZ and rotate the wrist UVW. THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
 
 Concurrently we can add a tool on the end of the arm and build a system to switch tools (tooling).  [#34](https://github.com/MarginallyClever/Robot-Overlord-App/issues/34)
 
