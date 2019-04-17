@@ -201,7 +201,7 @@ would register the robot for the service.
 
 ## Final steps
 
-If you have compiled your robot as a separate JAR file, put it in a folder that is part of the Java path.  The easiest is the same folder as the Robot Overlord JAR.
+If you have compiled your robot as a separate JAR file, put it in a folder that is part of the application class path.  The easiest is the same folder as the Robot Overlord JAR.
 
 You should now be able to run Robot Overlord and select Add Entity.  Sixi 2 will appear in the list of robots.  Select it and hit OK.  There will be a brief pause as the models load and then the robot will appear in the world.
 
