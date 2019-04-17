@@ -28,10 +28,13 @@ DHRobot_Sixi2 **can** override a method to draw the robot.
 
 ```java
 public class DHRobot_Sixi2 extends DHRobot {
+	public boolean isFirstTime;
+
 	public DHRobot_Sixi2() {
 		super();
 		// set the name as it will appear on the "Add Entity" panel.
 		setDisplayName("Sixi 2");
+		isFirstTime=true;
 	}
 ```
 
