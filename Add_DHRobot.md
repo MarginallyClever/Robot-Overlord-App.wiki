@@ -94,6 +94,7 @@ At the end of the method `refreshPose()` is called to set the initial position o
 
 ### Tell the system which Inverse Kinematic Solver to use
 ```java
+	@Override
 	public DHIKSolver getSolverIK() {
 		return new DHIKSolver_RTTRTR();
 	}
@@ -162,8 +163,16 @@ You can use one of these or build a new, custom solver derived from [com.margina
 	}
 ```
 Each link in the chain can have one model.  Models at this time can be AMF, PLY, STL, or OBJ format.
-Rotation adjustments are applied before origin adjustments. _Editor's note: confirm this is 100% accurate..._
-Ideally you will not need `Model.adjustRotation()` or `Model.adjustOrigin` because you fix it with some 3rd party tool such as your modelling program.  The origin of the model (0,0,0) should be at the point where this link rotates.
+
+`ModelFactory.createModelFromFilename("/Sixi2/anchor.stl",0.1f);` loads file _/Sixi2/anchor.stl_ at 0.1 scale.  Scale can be adjusted later with `Model.setScale()`.
+
+The origin of the model (0,0,0) should be at the point where this link rotates.  Rotation adjustments are applied before origin adjustments. _Editor's note: confirm this is 100% accurate..._
+
+Ideally you will not need `Model.adjustRotation()` or `Model.adjustOrigin()` or `Model.setScale()` because it should be fixed with some 3rd party tool before running Robot Overlord.
+
+It is a good practice is to optimize your model files to have the smallest number of faces possible: remove hidden faces, reduce detail, etc.
+
+`StringHelper.formatDouble(x)` shortens x to two decimal places.
 
 ### send a pose to the real robot connected to the user's computer
 ```java
@@ -181,10 +190,6 @@ Ideally you will not need `Model.adjustRotation()` or `Model.adjustOrigin` becau
 ```
 This method is only called when there is a single valid solution to the inverse kinematics solver AND the solution is within the rangeMin/rangeMax of each link AND the connection to the robot is open and ready to receive.
 
-`ModelFactory.createModelFromFilename("/Sixi2/anchor.stl",0.1f);` loads file _/Sixi2/anchor.stl_ at 0.1 scale.  Scale can be adjusted later with `Model.setScale()`.
-
-`StringHelper.formatDouble(x)` shortens x to two decimal places.
-
 By default Robot Overlord expects to talk over USB serial at 57600 baud.  Robot Overlord waits for a ">\n" message to know when it can send more data.
 
 ## Registering with the Service Provider
@@ -194,3 +199,13 @@ Robot Overlord uses [Java Service Providers](https://docs.oracle.com/javase/tuto
 `com.marginallyclever.robotOverlord.dhRobot.DHRobot_Sixi2`
 
 would register the robot for the service.
+
+## Final steps
+
+If you have compiled your robot as a separate JAR file, put it in a folder that is part of the Java path.  The easiest is the same folder as the Robot Overlord JAR.
+
+You should now be able to run Robot Overlord and select Add Entity.  Sixi 2 will appear in the list of robots.  Select it and hit OK.  There will be a brief pause as the models load and then the robot will appear in the world.
+
+Congratulations!
+
+For more help on this subject, please create a new issue or [join the discussion](https://www.marginallyclever.com/forums/)
