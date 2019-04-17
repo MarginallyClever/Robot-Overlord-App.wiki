@@ -1,5 +1,3 @@
-# How to add a serially linked robot
-
 This page will show you how to add a robot arm of your own design to Robot Overlord by using Sixi 2 as an example.
 You can find the code for Sixi 2 in [com.marginallyclever.robotOverlord.dhRobot.DHRobot_Sixi2](https://github.com/MarginallyClever/Robot-Overlord-App/blob/master/src/main/java/com/marginallyclever/robotOverlord/dhRobot/DHRobot_Sixi2.java).
 
