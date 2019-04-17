@@ -86,7 +86,7 @@ public class DHRobot_Sixi2 extends DHRobot {
 	}
 ```
 
-Recall that [D-H parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters)  use d, h, theta, and alpha for each linkage in the kinematic chain.  
+Recall that [D-H parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) use _d_, _h_, _theta_, and _alpha_ values to describe each link in the kinematic chain.
 
 DHRobot assumes _at most_ one parameter in each link will change while the robot is moving.  Thus the _flags_ set which parameter can be changed.
 
@@ -139,7 +139,31 @@ You can use one of these or build a new, custom solver derived from [com.margina
 		// draws the skeleton and the angle range limits, if toggled on.
 		super.render(gl2);
 	}
+
+	public void setupModels() {
+		try {
+			links.get(0).model = ModelFactory.createModelFromFilename("/Sixi2/anchor.stl",0.1f);
+			links.get(1).model = ModelFactory.createModelFromFilename("/Sixi2/shoulder.stl",0.1f);
+			links.get(2).model = ModelFactory.createModelFromFilename("/Sixi2/bicep.stl",0.1f);
+			links.get(3).model = ModelFactory.createModelFromFilename("/Sixi2/forearm.stl",0.1f);
+			links.get(5).model = ModelFactory.createModelFromFilename("/Sixi2/tuningFork.stl",0.1f);
+			links.get(6).model = ModelFactory.createModelFromFilename("/Sixi2/picassoBox.stl",0.1f);
+			links.get(7).model = ModelFactory.createModelFromFilename("/Sixi2/hand.stl",0.1f);
+
+			// if your STL files have the wrong origin, you can adjust it:
+			links.get(0).model.adjustOrigin(new Vector3d(0, 0, 5.150f));
+
+			// if your STL files have the wrong orientation, you can adjust it:
+			links.get(0).model.adjustRotation(new Vector3d(90,90,0));
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
 ```
+Each link in the chain can have one model.  Models at this time can be AMF, PLY, STL, or OBJ format.
+Rotation adjustments are applied before origin adjustments. _Editor's note: confirm this is 100% accurate..._
+Ideally you will not need `Model.adjustRotation()` or `Model.adjustOrigin` because you fix it with some 3rd party tool such as your modelling program.  The origin of the model (0,0,0) should be at the point where this link rotates.
 
 ### send a pose to the real robot connected to the user's computer
 ```java
@@ -156,6 +180,8 @@ You can use one of these or build a new, custom solver derived from [com.margina
 	}
 ```
 This method is only called when there is a single valid solution to the inverse kinematics solver AND the solution is within the rangeMin/rangeMax of each link AND the connection to the robot is open and ready to receive.
+
+`ModelFactory.createModelFromFilename("/Sixi2/anchor.stl",0.1f);` loads file _/Sixi2/anchor.stl_ at 0.1 scale.  Scale can be adjusted later with `Model.setScale()`.
 
 `StringHelper.formatDouble(x)` shortens x to two decimal places.
 
