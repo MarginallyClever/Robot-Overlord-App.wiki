@@ -22,8 +22,9 @@ DHRobot_Sixi2 **must** override a few methods:
 * the constructor.
 * a method to describe the D-H parameters.
 * a method to tell the system which Inverse Kinematic Solver to use.
-* a method to draw the 3D models to your taste.
 * a method to send a pose to the real robot connected to the user's computer.
+
+DHRobot_Sixi2 **can** override a method to draw the robot.
 
 ### The constructor
 
@@ -107,7 +108,27 @@ At this time there are four solvers:
 
 You can use one of these or build a new, custom solver derived from [com.marginallyclever.robotOverlord.dhRobot.DHIKSolver](https://github.com/MarginallyClever/Robot-Overlord-App/blob/master/src/main/java/com/marginallyclever/robotOverlord/dhRobot/DHIKSolver.java).
 
-### Draw the 3D models to your taste
+### send a pose to the real robot connected to the user's computer
+```java
+	@Override
+	public void sendPoseToRobot(DHKeyframe keyframe) {
+		sendLineToRobot("G0"
+			+" X"+StringHelper.formatDouble(keyframe.fkValues[0])
+			+" Y"+StringHelper.formatDouble(keyframe.fkValues[1])
+			+" Z"+StringHelper.formatDouble(keyframe.fkValues[2])
+			+" U"+StringHelper.formatDouble(keyframe.fkValues[3])
+			+" V"+StringHelper.formatDouble(keyframe.fkValues[4])
+			+" W"+StringHelper.formatDouble(keyframe.fkValues[5])
+			);
+	}
+```
+This method is only called when there is a single valid solution to the inverse kinematics solver AND the solution is within the rangeMin/rangeMax of each link AND the connection to the robot is open and ready to receive.
+
+By default Robot Overlord expects to talk over USB serial at 57600 baud.  Robot Overlord waits for a ">\n" message to know when it can send more data.
+
+`StringHelper.formatDouble(x)` shortens x to two decimal places.
+
+### Draw the robot
 ```java
 	@Override
 	public void render(GL2 gl2) {
@@ -171,26 +192,6 @@ The origin of the model (0,0,0) should be at the point where this link rotates. 
 Ideally you will not need `Model.adjustRotation()` or `Model.adjustOrigin()` or `Model.setScale()` because it should be fixed with some 3rd party tool before running Robot Overlord.
 
 It is a good practice is to optimize your model files to have the smallest number of faces possible: remove hidden faces, reduce detail, etc.
-
-`StringHelper.formatDouble(x)` shortens x to two decimal places.
-
-### send a pose to the real robot connected to the user's computer
-```java
-	@Override
-	public void sendPoseToRobot(DHKeyframe keyframe) {
-		sendLineToRobot("G0"
-			+" X"+StringHelper.formatDouble(keyframe.fkValues[0])
-			+" Y"+StringHelper.formatDouble(keyframe.fkValues[1])
-			+" Z"+StringHelper.formatDouble(keyframe.fkValues[2])
-			+" U"+StringHelper.formatDouble(keyframe.fkValues[3])
-			+" V"+StringHelper.formatDouble(keyframe.fkValues[4])
-			+" W"+StringHelper.formatDouble(keyframe.fkValues[5])
-			);
-	}
-```
-This method is only called when there is a single valid solution to the inverse kinematics solver AND the solution is within the rangeMin/rangeMax of each link AND the connection to the robot is open and ready to receive.
-
-By default Robot Overlord expects to talk over USB serial at 57600 baud.  Robot Overlord waits for a ">\n" message to know when it can send more data.
 
 ## Registering with the Service Provider
 
