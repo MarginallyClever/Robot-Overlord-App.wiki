@@ -195,7 +195,7 @@ It is a good practice is to optimize your model files to have the smallest numbe
 
 ## Registering with the Service Provider
 
-Robot Overlord uses [Java Service Providers](https://docs.oracle.com/javase/tutorial/ext/basics/spi.html) to determine which Entities are available for users.  The file /src/main/resources/META-INF/services/com.marginallyclever.robotOverlord.Entity contains a list of Entities that can be created in the world.  Each entity should be listed once.  Whether you create the class directly in the Robot Overlord app or as a stand-alone JAR file, you must have service file and it must contain a line describing your class.  In our example:
+Robot Overlord uses [Java Service Providers](https://docs.oracle.com/javase/tutorial/ext/basics/spi.html) to determine which Entities are available for users.  The file _/src/main/resources/META-INF/services/com.marginallyclever.robotOverlord.Entity_ contains a list of Entities that can be created in the world.  Each entity should be listed once.  Whether you create the class directly in the Robot Overlord app or as a stand-alone JAR file, you must have service file and it must contain a line describing your class.  In our example:
 
 `com.marginallyclever.robotOverlord.dhRobot.DHRobot_Sixi2`
 
