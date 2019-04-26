@@ -1,12 +1,10 @@
-h1. How to get started coding on the Robot Overlord project
-
 _last tested 2019-04-26_
 
-h2. Help
+h1. Help
 
 Please visit "the marginallyclever.com support forums":https://www.marginallyclever.com/forums/
 
-h2. Install JDK
+h1. Install JDK
 
 Robot Overlord Java Application requires the "Java Development Kit (JDK) v8+":https://jdk.java.net/
 
@@ -14,7 +12,7 @@ Robot Overlord Java Application requires the "Java Development Kit (JDK) v8+":ht
 * Windows: https://stackoverflow.com/a/52531093 _untested_
 * Linux: https://linuxize.com/post/install-java-on-ubuntu-18-04/ _untested_
 
-h2. Eclipse IDE
+h1. Eclipse IDE
 
 * "Download Eclipse IDE":https://www.eclipse.org/ide/
 * Install & run application
@@ -35,7 +33,7 @@ Project now opens and reports missing dependency Kabeja.
 
 Application should now launch.
 
-h2. IntelliJ IDE
+h1. IntelliJ IDE
 
 _untested_
 
