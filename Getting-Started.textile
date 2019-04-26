@@ -6,7 +6,7 @@ Please visit "the marginallyclever.com support forums":https://www.marginallycle
 
 h1. Install JDK
 
-Robot Overlord Java Application requires the "Open Java Development Kit (OpenJDK) v8+":https://jdk.java.net/
+Robot Overlord Java Application requires the "Open Java Development Kit (OpenJDK)":https://jdk.java.net/ .  The latest version is the "ready to use" edition.
 
 * OSX: Unarchive the OpenJDK tar, and place the resulting folder (i.e. jdk-12.jdk) into your /Library/Java/JavaVirtualMachines/ folder since this is the standard and expected location of JDK installs. You can also install anywhere you want in reality.
 * Windows: https://stackoverflow.com/a/52531093 _untested_
