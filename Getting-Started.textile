@@ -37,7 +37,7 @@ h1. IntelliJ IDE
 
 _untested_
 
-h2. Old notes
+h1. Old notes
 
 h4. IDE and build tools notes
 
