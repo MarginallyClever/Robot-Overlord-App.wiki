@@ -1,8 +1,45 @@
 h1. How to get started coding on the Robot Overlord project
 
-h3. Technical Requirements for Robot Overlord Java Application 
+_last tested 2019-04-26_
 
-* "Java Development Kit (JDK) v8+":https://jdk.java.net/
+h2. Help
+
+Please visit "the marginallyclever.com support forums":https://www.marginallyclever.com/forums/
+
+h2. Install JDK
+
+Robot Overlord Java Application requires the "Java Development Kit (JDK) v8+":https://jdk.java.net/
+
+* OSX: Unarchive the OpenJDK tar, and place the resulting folder (i.e. jdk-12.jdk) into your /Library/Java/JavaVirtualMachines/ folder since this is the standard and expected location of JDK installs. You can also install anywhere you want in reality.
+* Windows: https://stackoverflow.com/a/52531093 _untested_
+* Linux: https://linuxize.com/post/install-java-on-ubuntu-18-04/ _untested_
+
+h2. Eclipse IDE
+
+* "Download Eclipse IDE":https://www.eclipse.org/ide/
+* Install & run application
+* Select _Checkout projects from Git > Clone URI > Url=https://github.com/MarginallyClever/Robot-Overlord-App > Next > (dev & master branch) > Next_
+* Install Git if required
+* Complete clone of repository
+* Do NOT import project.  Close the wizard.
+* Eclipse > File > Import > Maven > Existing Maven Projects > (locate robot overlord folder in your local github folder)
+
+Project now opens and reports missing dependency Kabeja.
+* "Download Kabeja source":http://kabeja.sourceforge.net/download/download.html
+* Eclipse will say there is a Build Path Problem: "The container 'Maven Dependencies' references non existing library '(target path)/kabeja-0.4.jar'.  Open the zip file you downloaded and copy lib/kabeja-0.4.jar to the target path.
+* select Robot-Overlord project and choose Maven > Update Project... > Ok
+* select Robot-Overlord > Debug As > Java Application
+* select com.marginallyclever.robotOverlord.RobotOverlord as main class.
+* wait while Eclipse builds the workspace
+* "Errors exist...Proceed with launch?" Select Proceed.
+
+Application should now launch.
+
+h2. IntelliJ IDE
+
+_untested_
+
+h2. Old notes
 
 h4. IDE and build tools notes
 
@@ -73,4 +110,4 @@ Please visit "the marginallyclever.com support forums":https://www.marginallycle
 
 h3. Thanks
 
-Thank you to Chris Mills for contributing these instructions.
+Thank you to Chris Mills for contributing the original version of these instructions.
