@@ -2,7 +2,7 @@ h1. How to get started coding on the Robot Overlord project
 
 h3. Technical Requirements for Robot Overlord Java Application 
 
-* "Java Development Kit [version 8+]":http://www.oracle.com/technetwork/java/javase/downloads/index.html
+* "Java Development Kit (JDK) v8+":https://jdk.java.net/
 
 h4. IDE and build tools notes
 
