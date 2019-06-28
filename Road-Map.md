@@ -10,6 +10,7 @@ _Last updated 2019-04-08_
 
 **We have full solving of inverse kinematics (IK).**
 2019-04-04: we have solving of the spherical wrist, but nothing to compensate for flipping around the singularity.
+2019-06-25: we have solved the spherical wrist correctly.
 
 We can load and display static models in the world.
 
@@ -21,7 +22,14 @@ We will read sensor input from the real robot and use that to adjust the FK of t
 
 Concurrently we will find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
 
-When we have Jacobians THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) THEN we can use the controls to move XYZ and rotate the wrist UVW. THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
+When we have Jacobians THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) 2019-06-28: Well no, that's not what jacobians are for.  We can detect forces on the arm as well as push thing with the arm at a controlled amount of force.
+
+THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  2019-06-28: Well no, we don't need jacobians for that.
+
+When we have path control AND joystick support THEN we can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  
+
+When we have path control AND sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
+
 
 Concurrently we can add a tool on the end of the arm and build a system to switch tools (tooling).  [#34](https://github.com/MarginallyClever/Robot-Overlord-App/issues/34)
 
