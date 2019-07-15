@@ -10,6 +10,7 @@ World serialized to file, which should serialize all children and sub children a
 
 # Frame data #
 unknown number of either
+
 1. ANOTHER FRAME FLAG + Single Frame
 1. NO MORE FRAMES FLAG
 
@@ -19,6 +20,7 @@ unknown number of either
 
 # Action data #
 unknown number of either
+
 1. ANOTHER ACTION FLAG + Single Action
 1. NO MORE ACTIONS FLAG
 
