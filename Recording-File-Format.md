@@ -23,4 +23,4 @@ unknown number of either
 (b) NO MORE ACTIONS FLAG
 
 # Single Action #
-Action serialized.
+Action serialized.  actions are not undo-able?
