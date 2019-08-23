@@ -24,13 +24,15 @@ Concurrently we can add a tool on the end of the arm and build a system to switc
 
 When we have tooling THEN we can add pick up/drop off models with the tool (Part handling) [#35](https://github.com/MarginallyClever/Robot-Overlord-App/issues/35). When we have tooling THEN might add gripper open/close? (tool animation) [#36](https://github.com/MarginallyClever/Robot-Overlord-App/issues/36).
 
+We have linear paths over time and we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  
+
 ## Where we are going (high level)
 
 Concurrently we will find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
 
 When we have Jacobians THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) 2019-06-28: Well no, that's not what jacobians are for.  We can detect forces on the arm as well as push thing with the arm at a controlled amount of force.
 
-When we have linear paths over time THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  2019-06-28: Well no, we don't need jacobians for that.
+When we have linear paths over time THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  
 
 When we sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
 
