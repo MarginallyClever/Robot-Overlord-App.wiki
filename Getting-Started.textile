@@ -1,5 +1,3 @@
-_last tested 2019-04-26_
-
 h1. Help
 
 Please visit "the marginallyclever.com support forums":https://www.marginallyclever.com/forums/ or post an issue ticket to this repository.
@@ -22,11 +20,6 @@ h1. Eclipse IDE
 * Complete clone of repository
 * Do NOT import project.  Close the wizard.
 * Eclipse > File > Import > Maven > Existing Maven Projects > (locate robot overlord folder in your local github folder)
-
-Project now opens and reports missing dependency Kabeja.
-* "Download Kabeja zip":http://kabeja.sourceforge.net/download/download.html
-* Eclipse will say there is a Build Path Problem: "The container 'Maven Dependencies' references non existing library '(target path)/kabeja-0.4.jar'.  Open the zip file you downloaded and copy lib/kabeja-0.4.jar to (target path)/kabeja-0.4.jar.
-* select Robot-Overlord project and choose Maven > Update Project... > Ok
 
 You should be mostly error message free now.
 * select Robot-Overlord > Debug As > Java Application
