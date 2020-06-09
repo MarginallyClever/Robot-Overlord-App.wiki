@@ -2,6 +2,10 @@
 
 GCODE is the language that a Sixi robot understands.  It is a text-based human readable format to simplify testing and understanding.  if you know your GCODE then you can make a Sixi robot do whatever you want.
 
+When [your robot can talk to RO](https://www.marginallyclever.com/2020/06/how-to-make-your-robot-arm-talk-to-robot-overlord/) 
+and [your robot arm model is in RO](https://www.marginallyclever.com/2020/06/how-to-add-your-robot-arm-model-to-robot-overlord/)
+then RO can do all the path planning and record/playback stuff for you.
+
 ## What is the syntax?
 
 [line number]command[options][checksum]
