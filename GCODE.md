@@ -54,7 +54,7 @@ Set and report home offsets.  If no number given, report only.
 
 **M306** L[0...5] [Pd] [Id] [Dd]
 
-Adjust PID and report new values.  If no number given, report only.
+Adjust PID and report new values.  If no number given, report only.  L is the joint number where X is J0 and W is J5. 
 
 **M428**
 
