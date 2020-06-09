@@ -30,77 +30,90 @@ _The most up to date info can always be found in the firmware parser.h file._
 **d** means potentially decimal number
 
 
-**M110**:
-M110 [Nw] Set and report line number.
-If no number given, report only.
+**M110** [Nw]
 
-**M111**:
-M111 [Sw] 
+Set and report line number. If no number given, report only.
+
+**M111** [Sw] 
+
 Sets flags to n.  If no number given, report only.
+
 Combine any valid flags: 1 (echo)
 
+**M112**
 
-**M112**:
 Emergency stop.  Set all PIDS to zero.
 
-**M114**:
+**M114**
+
 Report current target position, max feedrate, and max acceleration.
 
-**M206**:
-M206 [Xd] [Yd] [Zd] [Ud] [Vd] [Wd]
+**M206** [Xd] [Yd] [Zd] [Ud] [Vd] [Wd]
+
 Set and report home offsets.  If no number given, report only.
 
-**M306**:
-M306 L[0...5] [Pd] [Id] [Dd]
+**M306** L[0...5] [Pd] [Id] [Dd]
+
 Adjust PID and report new values.  If no number given, report only.
 
-**M428**: 
+**M428**
+
 Set home position to the current raw angle values.  As soon as this executes the robot will believe the joint angles are X0 Y-90 Z0 U0 V0 W0.
 
-**M500**:
+**M500**
+
 Save home offsets.
 
-**M501**:
+**M501**
 Load home offsets.
 
-**M502**:
+**M502**
+
 Reset the home offsets to zero.
 
-**M503**:
+**M503**
+
 Report the home offsets.
   
-**D17**:
+**D17**
+
 Report adjusted sensor values.
 
-**D18**:
+**D18**
+
 Copy sensor values to motor step positions.  Deprecated?
 
-**D19**:
+**D19**
+
 Toggle continuous D17 reporting.
 
-**D20**:
+**D20**
+
 Turn off position error.
 
-**D21**:
-D21 [Pb]
+**D21** [Pb]
+
 Set and report limit checking.
 
-**D22**:
+**D22**
+
 Save all PID values to EEPROM.
 
-**D50**:
-D50 [Sb]
+**D50** [Sb]
+
 Set and report strict mode.  When strict mode is on all commands MUST have a checksum.
   
-**G01**:
-G0/G1 [Xd] [Yd] [Zd] [Ud] [Vd] [Wd]
+**G0** [Xd] [Yd] [Zd] [Ud] [Vd] [Wd]
 Set the target adjusted joint angles to the values provided.  If a value is not given, the target angle for that joint does not change.
 
-**G28**:
+**G28**
+
 Go to home position
 
-**G90**:
+**G90**
+
 Set absolute mode
 
-**G91**:
+**G91**
+
 Set relative mode
