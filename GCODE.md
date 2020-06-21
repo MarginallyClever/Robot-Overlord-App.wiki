@@ -108,7 +108,7 @@ Save all PID values to EEPROM.
 Set and report strict mode.  When strict mode is on all commands MUST have a checksum.
   
 **G0** [Xd] [Yd] [Zd] [Ud] [Vd] [Wd]
-Set the target adjusted joint angles to the values provided.  If a value is not given, the target angle for that joint does not change.
+Set the target adjusted joint angles to the values provided.  If a value is not given, the target angle for that joint does not change.  If any part of the requested destination is outside of range a "LIMIT MIN/MAX [joint number]" for each part will be displayed and no action will be taken.
 
 **G28**
 
