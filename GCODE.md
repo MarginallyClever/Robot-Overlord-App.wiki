@@ -87,9 +87,9 @@ Report adjusted sensor values.
 
 Copy sensor values to motor step positions.  Deprecated?
 
-**D19**
+**D19** [Pb]
 
-Toggle continuous D17 reporting.
+Set and report continuous D17 reporting.
 
 **D20**
 
