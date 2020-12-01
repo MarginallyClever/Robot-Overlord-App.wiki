@@ -16,7 +16,7 @@ We can load and display static models in the world.
 
 We have joystick support [#27](https://github.com/MarginallyClever/Robot-Overlord-App/issues/27) for joystick control [#28](https://github.com/MarginallyClever/Robot-Overlord-App/issues/28).
 
-We read sensor input from the real robot and use that to adjust the FK of the robot (sensor feedback ).  [#29](https://github.com/MarginallyClever/Robot-Overlord-App/issues/29)
+We read sensor input from the real robot and use that to adjust the FK of the robot (sensor feedback).  [#29](https://github.com/MarginallyClever/Robot-Overlord-App/issues/29)
 
 We can record, save, load, and playback recordings of joystick input.  We can have drive-to-teach [#32](https://github.com/MarginallyClever/Robot-Overlord-App/issues/32).  
 
@@ -26,37 +26,19 @@ When we have tooling THEN we can add pick up/drop off models with the tool (Part
 
 We have linear paths over time and we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  
 
+We can find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
+
+We can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  
+
+
 ## Where we are going (high level)
 
-Concurrently we will find Jacobians for Sixi2 and solve force, velocity, acceleration, and dynamics. [#30](https://github.com/MarginallyClever/Robot-Overlord-App/issues/30)
-
-When we have Jacobians THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) 2019-06-28: Well no, that's not what jacobians are for.  We can detect forces on the arm as well as push thing with the arm at a controlled amount of force.
-
-When we have linear paths over time THEN we can record, save, load, edit, and playback those paths (path control) [#4](https://github.com/MarginallyClever/Robot-Overlord-App/issues/4).  
+When we have Jacobians AND a stiff enough robot THEN we can _safely_ move in linear paths over time.  [#31](https://github.com/MarginallyClever/Robot-Overlord-App/issues/31) 2019-06-28: Well no, that's not what jacobians are for.  We can detect forces on the arm as well as push thing with the arm at a controlled amount of force.  but we can also detect difference between force expected and force sensed and stop if the error is too high.
 
 When we sensor feedback THEN we can have push-to-teach [#33](https://github.com/MarginallyClever/Robot-Overlord-App/issues/33).
 
 When we can switch tools AND pick up and move parts AND record the process THEN we can gamify programming tasks for the arm and build scripts to begin manufacturing (Gamification 1) [#37](https://github.com/MarginallyClever/Robot-Overlord-App/issues/37).
 
-## Where we are (code level)
-
-`com.marginallyclever.robotOverlord.dhRobot` is the package where everything is happening right now.
-
-`DHRobot` can render and animate a multi-axis arm with Forward Kinematics.  This is an abstract class that is never directly instantiated.
-A DHRobot contains a chain of `DHLink` instances.
-
-`DHPanel` provides on-screen controls for the DHRobot.
-`DHLinkPanel` is an on-screen representation of each DHLink in the DHRobot.
-
-`DHRSixi2` is a DHRobot that sets up a Sixi2 robot and renders the meshes (makes it look pretty).  In the app get to the world panel (may require hitting escape), then click Add > DHRSixi2.
-
-`DHIKSolveRTT` can solve inverse kinematics for a 3-axis robot like a palletizing robot.
-`DHIKSolveRTTRTR` builds on DHIKSolveRTT and should solve the spherical wrist as well.
-
 h2. Where we are going (code level)
 
-To finish IK, `DHIKSolveRTTRTR` needs to solve the spherical wrist.  We should be able to show that IK(FK(A))=A.
-
-`DHKeyframe` saves the pose state of a DHRobot.  Stringing a series of DHKeyframes together should create an animation over time.
-
-Although recordings with one arm and one joystick have worked, it will be a challenge to maintain these recordings, especially when there are many joysticks and/or many arms.
+We have OpenCV camera calibration in reach, and we can start to reconstruct scenes to identify collidable shapes.
