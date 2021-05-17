@@ -4,11 +4,12 @@ Developing robots and programming is not easy.  Anything that makes it easier is
 
 Don't force developers to use a custom linux distro on a dedicated box.  Make package management and pre-requisites as easy as possible.
 
-##
+## Reduce the write-compile-run-test-repeat time
 
-Reduce the write-compile-run-test-repeat time.  Java throws away the compile button completely and often lets developers edit code in real time without restarting the app.  
+Waiting for compilation and program execution breaks concentration, which makes debugging much harder.
+Java throws away the compile button completely and often lets developers change code without restarting the app.  
 
-## Reduce the threat surface
+## Reduce the problem surface
 
 There are areas in your code where mistakes could happen.  Make that area as small as possible and your search will be faster.  By leveraging existing code written by others and building on top of it, you only have to worry about your robot.  Not the graphics engine, not the GUI, just your specific robot stuff.
 
