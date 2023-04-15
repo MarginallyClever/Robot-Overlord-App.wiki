@@ -1,5 +1,7 @@
 This is the specification for the robot library format, to be used with version 2.5.0 onwards.
 
+It is based on the [Arduino Library Specification rev2.2](https://arduino.github.io/arduino-cli/0.32/library-specification/).  
+
 ## Library format (rev 1.0)
 
 The most significant addition to the format is the ability to add information about the library itself through a properties file called `robot.properties`.
