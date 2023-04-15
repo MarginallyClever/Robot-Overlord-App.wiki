@@ -17,11 +17,11 @@ There are areas in your code where mistakes could happen.  Make that area as sma
 
 Modern graphics engines use the *fixed function pipeline*.  To draw a triangle on the screen you need to make a buffer; fill the buffer with data; send it to the video card; write a shader in a *shader language* (that is different for each video card vendor!); and finally put all that together to get one triangle.  OpenGL 2.0 you write
 
-gl2.glBegin(GL2.GL_TRIANGLES);
-gl2.glVertex3d( 0, 0,0);
-gl2.glVertex3d(-2, 1,0);
-gl2.glVertex3d(-2,-1,0);
-gl2.glEnd();
+    gl2.glBegin(GL2.GL_TRIANGLES);
+    gl2.glVertex3d( 0, 0,0);
+    gl2.glVertex3d(-2, 1,0);
+    gl2.glVertex3d(-2,-1,0);
+    gl2.glEnd();
 
 You can do that without restarting the app!
 
