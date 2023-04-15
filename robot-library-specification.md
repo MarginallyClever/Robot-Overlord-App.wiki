@@ -17,7 +17,7 @@ Unless noted otherwise below, all fields are **required**. The available fields 
 * **maintainer** - name and email of the maintainer
 * **sentence** - describes the robot in one line.
 * **paragraph** - optional.  longer description that is displayed after the first sentence.
-* **image_url** - link to thumbnail preview of the robot.  jpg or png format.
+* **image_url** - link to thumbnail preview of the robot.  jpg or png format.  The ideal image size is 128x128.
 * **url** - the URL of the library project, for a person to visit. For example, the project's GitHub page. This is used for the "More info" links in Package Manager
 
 ## sample
