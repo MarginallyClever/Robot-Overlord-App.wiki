@@ -1,5 +1,3 @@
-# Load and move a robot
-
 - in the main menu select `Demos > get more robots` to open the Robot Library window.
 - choose the Sixi 3 robot and click "install".  
 - close the Robot Library window.
