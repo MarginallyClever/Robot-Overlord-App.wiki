@@ -3,6 +3,9 @@
 - close the Robot Library window.
 - go to `Demos > MarginallyClever > Sixi- > 3.0.0 > sixi3-5.ro`
 - The Sixi3 5-axis robot should appear at the world origin.
+
+![image](https://user-images.githubusercontent.com/1464454/236692444-a39afa77-e0b7-4b05-a53b-2d356fe3e128.png)
+
 - in the top-right Entity Manager panel expand the tree and look for 'Sixi3`.  Select it.
 - in the bottom-right Component Manager there should be block such as PoseComponent, MeshFromFile, MaterialComponent, and RobotComponent.
 - in RobotComponent select `Control Panel`.  The Control Panel window will open.
