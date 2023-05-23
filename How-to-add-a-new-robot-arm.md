@@ -27,3 +27,4 @@ The table then has _\# Joints_ rows with the following values:
 
 - When the panel is opened several new Entities and Components are added to the robot's Root Entity if they are not detected.
 - Robot Overlord measures everything in centimeters, so if your model is 10x too large, you may be exporting in mm.  If it is 2.54x too large, you are exporting in inches.  Please use Blender or some other program to resize your models.
+- if you lower the number of joints the builder will not remove the extra Entities and Components.
