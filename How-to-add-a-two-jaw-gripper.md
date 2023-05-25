@@ -24,5 +24,5 @@ Here is a gripper with something to grab in the center.  The cylinder is the gri
 ![2023-05-24-01](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/0c478d86-5091-456c-b7d3-26acfcabc9e3)
 
 ## Notes
-- It is possible to put a Close Distance larger than an Open Distance and the jaws will move outwards.
+- It is possible to put a Close Distance larger than an Open Distance and the jaws will move outwards when they close.
 - At present the gripper will only grab items that are between the jaw centers.  Picking up a cylinder by opening jaws from inside will not work yet.
