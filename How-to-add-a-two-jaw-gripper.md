@@ -5,7 +5,7 @@ This process will create a 2 jaw gripper where the jaws both move towards the ce
 
 - add a new entity for the gripper root.  I have named it `Gripper`.
 - add a two entities under gripper.  I have named them `Jaw0` and `Jaw1`.
-- add one Shape to the gripper root and each Jaw.
+- add one `ShapeComponent` to the gripper root and each Jaw.  There are basic shapes like `Box`, `Sphere`, and `Cylinder`, as well as `MeshFromFile`.
 - Use the **Translate** and **Rotate** tools to position the jaws in the "open" state.
 - in gripper root add a `RobotGripperComponent`.
 
