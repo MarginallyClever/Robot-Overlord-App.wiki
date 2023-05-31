@@ -25,8 +25,9 @@ The table then has _\# Joints_ rows with the following values:
 
 # Ready to share
 
-- remove any non-essential items from your scene including floor and Main Camera.  You can undo to restore them later.
+- remove any non-essential items from your scene including floor and Main Camera.
 - save your project.
+- undo to restore your non-essentials.
 - in the same folder as your project, add a `robot.properties` file.
 
 ```
