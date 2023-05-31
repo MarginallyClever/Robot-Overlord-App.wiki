@@ -23,6 +23,31 @@ The table then has _\# Joints_ rows with the following values:
 - **Mesh**: The 3d mesh for this joint of the robot arm.
 - **D, R, Alpha, Theta**: [DH parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters).  Theta should be the angle of the arm in your design.  During normal operation Theta cannot be set outside the max/min limits.  It is best if you set the max/min before setting theta.
 
+# Final steps
+
+- remove any non-essential items from your scene including floor and Main Camera.  You can undo to restore them later.
+- save your project.
+- in the same folder as your project, add a `robot.properties` file.
+
+```
+name=[your robot name]
+version=1.0.0
+author=[your name]
+maintainer=[your name] <[your email]>
+sentence=[one sentence description]
+paragraph=[longer description appears after one sentence]
+image_url=[128x128 image]
+url=[your website or the github url]
+```
+
+- create a github repository for this folder
+- commit your changes
+- tag your last github commit same as the robot.properties `version`.
+- publish to github
+- make a Pull Request to https://github.com/MarginallyClever/robotoverlordarms/ and add your github URL to the `all_robots.txt` file.
+
+Congratulations!  You're done!
+
 # Notes
 
 - When the panel is opened several new Entities and Components are added to the robot's Root Entity if they are not detected.
