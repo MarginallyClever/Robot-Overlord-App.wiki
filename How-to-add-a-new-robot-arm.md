@@ -23,7 +23,7 @@ The table then has _\# Joints_ rows with the following values:
 - **Mesh**: The 3d mesh for this joint of the robot arm.
 - **D, R, Alpha, Theta**: [DH parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters).  Theta should be the angle of the arm in your design.  During normal operation Theta cannot be set outside the max/min limits.  It is best if you set the max/min before setting theta.
 
-# Ready to share?
+# Share your robot with everyone
 
 - [create a new github project](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project)
 - remove any non-essential items from your scene including floor and Main Camera.
