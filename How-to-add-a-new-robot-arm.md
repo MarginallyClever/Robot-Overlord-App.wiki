@@ -23,12 +23,14 @@ The table then has _\# Joints_ rows with the following values:
 - **Mesh**: The 3d mesh for this joint of the robot arm.
 - **D, R, Alpha, Theta**: [DH parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters).  Theta should be the angle of the arm in your design.  During normal operation Theta cannot be set outside the max/min limits.  It is best if you set the max/min before setting theta.
 
-# Ready to share
+# Ready to share?
 
+- [create a new github project](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project)
 - remove any non-essential items from your scene including floor and Main Camera.
-- save your project.
+- save your project to `$USERPATH/RobotOverlord/Scene`.
+- copy the contents of `$USERPATH/RobotOverlord/Scene` to your gibhub project folder.
 - undo to restore your non-essentials.
-- in the same folder as your project, add a `robot.properties` file.
+- in our gibhub project folder add a `robot.properties` file.
 
 ```
 name=[your robot name]
@@ -41,16 +43,17 @@ image_url=[128x128 image]
 url=[your website or the github url]
 ```
 
-- create a github repository for this folder
-- commit your changes
+- commit your changes but do not publish yet.
 - tag your last github commit same as the robot.properties `version`.
-- publish to github
+- publish to github.
 - make a Pull Request to https://github.com/MarginallyClever/robotoverlordarms/ and add your github URL to the `all_robots.txt` file.
 
-Congratulations!  You're done!
+Your robot will be available to everyone once the master list is updated.  Congratulations!
 
 # Notes
 
 - When the panel is opened several new Entities and Components are added to the robot's Root Entity if they are not detected.
 - Robot Overlord measures everything in centimeters, so if your model is 10x too large, you may be exporting in mm.  If it is 2.54x too large, you are exporting in inches.  Please use Blender or some other program to resize your models.
 - if you lower the number of joints the builder will not remove the extra Entities and Components.
+
+_last reviewed version: 2.6.2_
