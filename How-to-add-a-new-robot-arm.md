@@ -30,7 +30,7 @@ The table then has _\# Joints_ rows with the following values:
 - save your project to `$USERPATH/RobotOverlord/Scene`.
 - copy the contents of `$USERPATH/RobotOverlord/Scene` to your gibhub project folder.
 - undo to restore your non-essentials.
-- in our gibhub project folder add a `robot.properties` file.
+- in our gibhub project folder add a `robot.properties` file that follows the (robot library specification)[https://github.com/MarginallyClever/Robot-Overlord-App/wiki/Robot-Library-Specification]
 
 ```
 name=[your robot name]
