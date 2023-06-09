@@ -1,5 +1,7 @@
 # Setup
 
+![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/8b835707-1243-483f-b7c6-ae19e97f17a1)
+
 - run Robot Overlord.
 - In the top-right Entity Manager, click on `Scene` and then the `+` above.
 - Select the new Entity.  We will refer to this as the robot's Root Entity.
