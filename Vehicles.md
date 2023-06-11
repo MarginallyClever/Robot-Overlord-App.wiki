@@ -9,8 +9,13 @@
  - Desired turn will immediately affect tank, omni, and mecanum vehicles.
  - Desired forward will immediately affect all vehicles.  Turn will only affect FWD and RWD when the vehicle is moving.
  - Desired strafe will immediately affect omni, and mecanum vehicles.
+3. Click on the "Drive" button.
 
-Note in `2.6.4` the "drive" button does nothing.
+![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/3b912d7b-bbae-4588-9d5a-ecf3b2ef0d85)
+
+- Throttle: the forward velocity
+- Steering: the turn velocity
+- Strafe: the strafe velocity
 
 ## Create a vehicle (easy way)
 
