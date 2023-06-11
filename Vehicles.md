@@ -1,5 +1,17 @@
 ![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/dca69d64-0867-4fd1-98fa-51db2d6f0adf)
 
+## Driving
+
+![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/7aeec5a2-e426-48eb-9c11-a1f4acd09655)
+
+1. Select the root of a vehicle.
+2. Locate CarComponent steering values.
+ - Desired turn will immediately affect tank, omni, and mecanum vehicles.
+ - Desired forward will immediately affect all vehicles.  Turn will only affect FWD and RWD when the vehicle is moving.
+ - Desired strafe will immediately affect omni, and mecanum vehicles.
+
+Note in `2.6.4` the "drive" button does nothing.
+
 ## Create a vehicle (easy way)
 
 The vehicle factory is available from `Demos > create vehicle`.
@@ -28,7 +40,7 @@ The vehicle factory is available from `Demos > create vehicle`.
 - All dimensions in centimeters, seconds, and kilograms.
 - All cars point forward on their X axis and up on their Z axis.
 - Unless noted, vehicles cannot strafe.
-- Vehicles were introduced in 2.6.4.
+- Vehicles were introduced in `2.6.4`.
 
 ## Create a vehicle (hard way)
 1. Create an entity called "car".  Add a CarComponent to car.
@@ -58,13 +70,3 @@ You can then select each motor to adjust their RPM/torque curves.
 12. In each ServoMotorComponent, add the wheel entity to the list of connections.
 
 You can then select each servo motor to adjust their RPM/torque curves and PID response.
-
-## Driving
-
-![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/7aeec5a2-e426-48eb-9c11-a1f4acd09655)
-
-1. Select the root of a vehicle.
-2. Locate CarComponent steering values.
- - Desired turn will immediately affect tank, omni, and mecanum vehicles.
- - Desired forward will immediately affect all vehicles.  Turn will only affect FWD and RWD when the vehicle is moving.
- - Desired strafe will immediately affect omni, and mecanum vehicles.
