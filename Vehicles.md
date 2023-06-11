@@ -60,3 +60,11 @@ You can then select each motor to adjust their RPM/torque curves.
 You can then select each servo motor to adjust their RPM/torque curves and PID response.
 
 ## Driving
+
+![image](https://github.com/MarginallyClever/Robot-Overlord-App/assets/1464454/7aeec5a2-e426-48eb-9c11-a1f4acd09655)
+
+1. Select the root of a vehicle.
+2. Locate CarComponent steering values.
+ - Desired turn will immediately affect tank, omni, and mecanum vehicles.
+ - Desired forward will immediately affect all vehicles.  Turn will only affect FWD and RWD when the vehicle is moving.
+ - Desired strafe will immediately affect omni, and mecanum vehicles.
