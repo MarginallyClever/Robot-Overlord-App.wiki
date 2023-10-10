@@ -15,18 +15,10 @@ There are areas in your code where mistakes could happen.  Make that area as sma
 
 ## Reduce the learning curve
 
-Modern graphics engines use the *fixed function pipeline*.  To draw a triangle on the screen you need to make a buffer; fill the buffer with data; send it to the video card; write a shader in a *shader language* (that is different for each video card vendor!); and finally put all that together to get one triangle.  OpenGL 2.0 you write
-
-    gl2.glBegin(GL2.GL_TRIANGLES);
-    gl2.glVertex3d( 0, 0,0);
-    gl2.glVertex3d(-2, 1,0);
-    gl2.glVertex3d(-2,-1,0);
-    gl2.glEnd();
-
-You can do that without restarting the app!
+By having many examples availble for download through the "get more robots" system, it's easy to see how a robot similar to what you want has already been done and then make your modifications.
 
 ## Reduce the obfuscation
 
-Game engines like Unity do a wonderful job of making many things easier.  But they are opaque - you cannot see what is going on under the hood.  This means you have no control, no power, and no clue.  
+Game engines like Unity do a wonderful job of making many things easier.  But!  They are opaque - you cannot see what is going on under the hood.  This means you have no control, no power, and no clue.  If something goes wrong you have to beg for help and hope someone eventually gets back to you, even if you have the skills to fix it yourself.  Robot Overlord is open source so you can see - and fix - any part you want.
 
 https://www.youtube.com/watch?v=pW-SOdj4Kkk
