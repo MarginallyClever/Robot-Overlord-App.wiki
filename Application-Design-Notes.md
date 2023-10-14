@@ -1,6 +1,10 @@
-The application should simulate any number of machines.  Therefore it should be modular.  It should be build on small, first-principle blocks that can be stacked to form larger behaviors.
+# Design goals
 
-The application is a Model-View-Control pattern built on an Entity-Component-System pattern.
+The application should simulate any number of different machines.  Therefore it should be built out of small, modular blocks that can be joined to form larger behaviors.  Research suggests that an Entity-Component-System would be ideal, as it has been used quite successfully in many games and engine systems to achieve similar results.
+
+It should have clear separation between the Model (serialized data), the Controllers (the systems which change the model) and the View (representations of the data to the user).  This is a Model-View-Controller pattern.
+
+It should be scriptable from within the application.  Something like a node-based system like (Donatello)[https://github.com/MarginallyClever/Donatello].
 
 ## Entity Model
 
