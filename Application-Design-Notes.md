@@ -8,32 +8,33 @@ It should be scriptable from within the application.  Something like a node-base
 
 ## Entity Model
 
-The Model an EntityManager that contains a tree of Entities.  On it's own it is a static thing.
+The Model an `c.m.r.entity.EntityManager` that contains a tree of `c.m.r.entity.Entity`.  On it's own it is a static thing.  The Model must be serializable so that the state can be saved and reused for testing.  The EntityManager fires events when Entities are added, removed, or renamed.
 
-Components are properties.  An Entity might have a PositionComponent or a ColorComponent.
-
-The Model must be serializable so that the state can be saved and reused for testing.  Therefore all Entities and Components must be serializable.  There should be a serialization unit test for every Component.
+`c.m.r.component.Components` are groups of related properties.  Common Components are `c.m.r.component.PoseComponent`, `c.m.r.component.ShapeComponent`, and `c.m.r.component.MaterialComponent`.  Entities may have many Components.  Entities cannot have two of the same Component.  Because the state of Entities must be serializable it follows that all Components must be serializable.  There should be a serialization unit test for every Component.
 
 ## Control Systems
 
-Systems are Controllers that update the Entities and Components.  An example would be a physics engine that updates the position of an entity based on the entity's Components for Mass and Intertia.
+Each `c.m.r.system.EntitySystem` is a Controller that updates Entities and Components.  The `c.m.r.systems.motor.MotorSystem` updates the sate of every `c.m.r.components.motors.MotorComponent`.  The `c.m.r.system.RayPickSystem` performs basic ray tracing and can return the nearest Entity/MeshComponent.  There are motion planners like `DogRobotSystem`, `CrabRobotSystem`, and `RobotArmSystem`.
 
-Systems can stack components together - When the OpenGLRenderPanel sees A Box Component with an adjacent MaterialComponent then the Box will be drawn according to the material properties.
+EntitySystems can stack components together - When the `c.m.r.renderpanel.OpenGLRenderPanel` sees a `c.m.r.components.shapes.BoxComponent` with an adjacent `c.m.r.components.MaterialComponent` then it will draw the Box according to the material properties.
 
-Systems can stack components between Entities - A parent with Gravity might affect the momentum of a child Entity with Mass.  
+EntitySystems can stack component effects between Entities - every `c.m.r.components.PoseComponent` has a local transform (this pose considered in isolation) and a world transform (the cumulative effect of all parent PoseComponents on this PoseComponent).
 
 ## View
-The view is the entire UX.  Robot Overlord is written in Java Swing for the GUI and Jogamp OpenGL for the 3D view.  
+The view is the entire UX.  Robot Overlord has:
+- one View written in with Swing for the GUI (in `c.m.r.swinginterface.*`) and 
+- one View written in with Jogamp OpenGL for the 3D display (in `c.m.r.renderpanel.*`)
 
 ### The GUI
-There are several components to the GUI.  
 
-The GUI has a EntityTreePanel that displays the contents of the EntityManager in a JTree.
+There are several parts to the GUI.  
+- The GUI has a `c.m.r.s.entitytreepanel.EntityTreePanel` that displays the contents of the `c.m.r.s.entitytreepanel.EntityManager` in a JTree.
+- The GUI has a `c.m.r.s.componentmanagerpanel.ComponentManagerPanel` that displays a list of the Components common to all the currently selected Entities.
 
-The GUI also has a ComponentManagerPanel displays a list of the Components common to all the currently selected Entities.
-ComponentManagerPanel then gives each System a ViewPanelFactory to generate the Swing GUI equivalent of each Component.  
+ComponentManagerPanel then gives each EntitySystem a `c.m.r.parameters.swing.ViewPanelFactory` to generate the Swing GUI equivalent of each Component.  ViewPanelFactory ensures that the Swing elements 
 
-ViewPanelFactory ensures that the JComponents have a consistent look and feel.  All GUIs for reading/changing a number look the same.  All dialogs for file selection look the same.  All of them work with Undo/Redo.
+- have a consistent look and feel across all Components; and
+- all work with Actions and Edits for the Undo/Redo system.
 
 ### 3D view
 The OpenGLRenderPanel is the class responsible for generating the 3D view.  It uses OpenGL 3 with vertex and fragment shaders.
