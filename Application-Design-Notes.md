@@ -1,8 +1,10 @@
 # Design goals
 
-The application should simulate any number of different machines.  We know from experience monolithic systems are difficult to maintain.  Therefore it should be built out of small, modular blocks that can be joined to form larger behaviors.  Research suggests that an [Entity Component System](https://en.wikipedia.org/wiki/Entity_component_system) would be ideal, as it has been used quite successfully in many games and simulation systems to achieve similar results.
+The application's goal is to simulate and program any number of different machines in a safe, easy environment.
 
-It should have clear separation between the Model (serialized data), the Controllers (the systems which change the model) and the View (representations of the data to the user).  This is a [Model-View-Controller pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
+We know from experience monolithic systems are difficult to maintain.  Therefore it should be built out of small, modular blocks that can be joined to form larger behaviors.  Research suggests that an [Entity Component System](https://en.wikipedia.org/wiki/Entity_component_system) would be ideal, as it has been used quite successfully in many games and simulation systems to achieve similar results.
+
+A [Model-View-Controller pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) will maintain clear separation between the Model (serialized data), the Controllers (the systems which change the model) and the View (representations of the data to the user).
 
 It should be scriptable from within the application.  Something like a node-based system like [Donatello](https://github.com/MarginallyClever/Donatello).
 
@@ -37,7 +39,8 @@ ComponentManagerPanel then gives each EntitySystem a `c.m.r.parameters.swing.Vie
 - all work with Actions and Edits for the Undo/Redo system.
 
 ### 3D view
-The OpenGLRenderPanel is the class responsible for generating the 3D view.  It uses OpenGL 3 with vertex and fragment shaders.
+The `c.m.r.renderpanel.OpenGLRenderPanel` is the class responsible for generating the 3D view.  It uses OpenGL 3 with vertex and fragment shaders.  It will attempt to render anything that has (at a minimum) a PoseComponent, a MaterialComponent, and a RenderComponent.
+
 
 #### Decorator pattern
 
