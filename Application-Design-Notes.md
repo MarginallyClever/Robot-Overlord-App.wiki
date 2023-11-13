@@ -8,6 +8,8 @@ A [Model-View-Controller pattern](https://en.wikipedia.org/wiki/Model%E2%80%93vi
 
 It should be scriptable from within the application.  Something like a node-based system like [Donatello](https://github.com/MarginallyClever/Donatello).
 
+It may be helpful to think of Systems as Services run by the application.  
+
 ## Entity Model
 
 The Model an `c.m.r.entity.EntityManager` that contains a tree of `c.m.r.entity.Entity`.  On it's own it is a static thing.  The Model must be serializable so that the state can be saved and reused for testing.  The EntityManager fires events when Entities are added, removed, or renamed.
